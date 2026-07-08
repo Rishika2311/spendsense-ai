@@ -198,10 +198,4 @@ MIT License — free to use, modify, and distribute.
 ## 👩‍💻 Author
 
 **Rishika** — MCA Final Year Project  
-Maharshi Dayanand Saraswati University, Ajmer (2026)# 💳 SpendSense AI
-
-> An intelligent Credit Card + UPI spending analysis system powered by Machine Learning.
-
-SpendSense AI unifies your credit card and UPI transaction data into a single pipeline that automatically **categorizes spending**, **detects anomalies**, **forecasts future spend**, and **recommends personalized budgets** — all through an interactive dashboard.
-
----
+Maharshi Dayanand Saraswati University, Ajmer (2026)
