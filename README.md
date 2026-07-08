@@ -8,7 +8,7 @@ SpendSense AI unifies your credit card and UPI transaction data into a single pi
 
 ## 🚀 Live Demo
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://spendsense-vxidehacmpkeluw8jykpxq.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://spendsense-ai-rishika.streamlit.app/)
 
 ---
 
